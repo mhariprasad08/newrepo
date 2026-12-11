@@ -1,3 +1,5 @@
 hello world. Class 34.
 This is my change on my new branch.
 I am learning Git and GitHub.
+
+Practicing Git branching and merging for Lab 302.1.2.
