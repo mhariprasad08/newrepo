@@ -1,1 +1,3 @@
-hello world.
+hello world. Class 34.
+This is my change on my new branch.
+I am learning Git and GitHub.
